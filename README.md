@@ -1,27 +1,24 @@
-# Tigrinya Learning – Version 0.3
+# SELAM – Deutsch ↔ Tigrinya (Version 0.4)
 
-## Inhalt
-- 21 strukturierte Fidel-Lektionen für die ersten drei Wochen
-- Fidel-Lexikon mit 33 Zeichenfamilien und jeweils sieben Ordnungen
-- Umschrift, Lautannäherung, Lese- und Schreibaufgaben
-- Apple-Pencil-/Touch-Schreibtrainer mit Vorlage, Farbe, Stiftbreite, Undo und Löschen
-- Wortschatzkarten und Liste
-- Mini-Quiz, eigene Audioaufnahme im Browser
-- Lernfortschritt lokal im Browser
-
-## Veröffentlichung auf GitHub Pages
-1. ZIP entpacken.
-2. `index.html` in dein Repository `tigrinya-learning` hochladen und die bestehende `index.html` ersetzen.
-3. Commit changes.
-4. GitHub Pages bleibt auf `main` und `/ (root)` eingestellt.
-5. Nach dem Deployment die Seite neu laden (ggf. Cache leeren).
-
-Website: https://tv55wwdfp7-ui.github.io/tigrinya-learning/
+## Enthalten
+- Zwei Lernrichtungen: Deutsch → Tigrinya und Tigrinya → Deutsch
+- Kursübersicht mit A1, A2, B1 und B2
+- Beispiellektionen mit Aufgaben und Selbstcheck
+- Fidel-Bereich und Schreibtrainer für Apple Pencil, Touch und Maus
+- Audio-Bereich zum lokalen Laden oder Aufnehmen von Sprecher-Audio
+- Lokale Fortschrittsspeicherung im Browser
 
 ## Wichtige Hinweise
-- Die Umschrift ist eine Lernannäherung, kein Ersatz für Muttersprachler-Audio.
-- Eine verlässliche, einheitliche Strichfolge ist nicht für jedes Zeichen angegeben. Die Website erfindet daher keine nummerierte Strichfolge.
-- Die Alphabetübersicht enthält auch Reihen, deren Verwendung im modernen Tigrinya unterschiedlich häufig ist.
-- Audioaufnahme wird lokal in der Browser-Sitzung verarbeitet und nicht hochgeladen.
-- Fortschritt wird in `localStorage` dieses Browsers gespeichert und synchronisiert sich nicht zwischen Geräten.
-- Keine automatische Spracherkennung oder Aussprachebewertung.
+- Es sind noch keine echten Muttersprachler-Aufnahmen enthalten. Audio muss von geeigneten Sprechern aufgenommen und mit deren Einwilligung bereitgestellt werden.
+- Audio-Dateien, die im Audio-Bereich geladen oder aufgenommen werden, bleiben nur in der aktuellen Browser-Sitzung und werden nicht dauerhaft gespeichert oder veröffentlicht.
+- Für eine öffentliche Plattform müssen Aufnahmen separat gehostet und Nutzungsrechte dokumentiert werden.
+- Die Tigrinya-Beispiele und Umschriften sind Prototyp-Inhalte und müssen vor einer öffentlichen Veröffentlichung von einer kompetenten Tigrinya-Lehrkraft/Muttersprachlerin bzw. einem Muttersprachler geprüft werden. Einige fortgeschrittene Inhalte sind bewusst als Platzhalter markiert.
+- Der Fidel-Bereich ist ein Lernwerkzeug, keine vollständige sprachwissenschaftliche Referenz.
+- Fortschritt wird in localStorage des jeweiligen Browsers gespeichert; keine geräteübergreifende Synchronisierung.
+
+## Veröffentlichung über GitHub Pages
+1. ZIP entpacken.
+2. `index.html` aus diesem Ordner in das Root-Verzeichnis deines GitHub-Repositories `tigrinya-learning` hochladen und die bisherige Datei ersetzen.
+3. Änderungen committen. GitHub Pages bleibt auf `main` / Root.
+4. Website neu laden. Falls eine alte Version angezeigt wird, Browser-Cache aktualisieren.
+
