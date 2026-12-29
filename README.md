@@ -1,23 +1,27 @@
-# Tigrinya Learning – Website-Prototyp 0.2
+# Tigrinya Learning – Version 0.3
 
-## Enthalten
-- 12 Fidel-Familien mit 84 Zeichen: H, L, M, S, B, Sh, K, N, R, T, Ḥ und Q
-- Übersicht der ersten fünf Lerneinheiten
-- Zeichen als gelernt markieren
-- Apple-Pencil-/Touch-Schreibtrainer mit Vorlage, Farbe, Stiftstärke, Rückgängig und Löschen
-- Vokabelkarten und Quiz
+## Inhalt
+- 21 strukturierte Fidel-Lektionen für die ersten drei Wochen
+- Fidel-Lexikon mit 33 Zeichenfamilien und jeweils sieben Ordnungen
+- Umschrift, Lautannäherung, Lese- und Schreibaufgaben
+- Apple-Pencil-/Touch-Schreibtrainer mit Vorlage, Farbe, Stiftbreite, Undo und Löschen
+- Wortschatzkarten und Liste
+- Mini-Quiz, eigene Audioaufnahme im Browser
 - Lernfortschritt lokal im Browser
 
-## Kostenlos veröffentlichen mit GitHub Pages
-1. Bei https://github.com anmelden.
-2. Neues **Public** Repository erstellen, z. B. `tigrinya-learning`.
-3. `index.html` in das Repository hochladen.
-4. Unter **Settings → Pages** `Deploy from a branch` wählen.
-5. Branch `main` und Ordner `/ (root)` auswählen und speichern.
-6. Die Seite erscheint unter `https://DEIN-NUTZERNAME.github.io/tigrinya-learning/`.
+## Veröffentlichung auf GitHub Pages
+1. ZIP entpacken.
+2. `index.html` in dein Repository `tigrinya-learning` hochladen und die bestehende `index.html` ersetzen.
+3. Commit changes.
+4. GitHub Pages bleibt auf `main` und `/ (root)` eingestellt.
+5. Nach dem Deployment die Seite neu laden (ggf. Cache leeren).
 
-## Auf dem iPad
-Die veröffentlichte Seite in Safari öffnen → Teilen → **Zum Home-Bildschirm**.
+Website: https://tv55wwdfp7-ui.github.io/tigrinya-learning/
 
-## Grenzen
-Noch keine Muttersprachler-Audioaufnahmen, Spracherkennung, Aussprachebewertung oder geräteübergreifende Synchronisierung. Lernstand wird lokal im Browser gespeichert. Für GitHub Pages im kostenlosen Tarif muss das Repository öffentlich sein. Umschriften und Schreibdetails sollten vor einem größeren Kursausbau fachlich geprüft werden.
+## Wichtige Hinweise
+- Die Umschrift ist eine Lernannäherung, kein Ersatz für Muttersprachler-Audio.
+- Eine verlässliche, einheitliche Strichfolge ist nicht für jedes Zeichen angegeben. Die Website erfindet daher keine nummerierte Strichfolge.
+- Die Alphabetübersicht enthält auch Reihen, deren Verwendung im modernen Tigrinya unterschiedlich häufig ist.
+- Audioaufnahme wird lokal in der Browser-Sitzung verarbeitet und nicht hochgeladen.
+- Fortschritt wird in `localStorage` dieses Browsers gespeichert und synchronisiert sich nicht zwischen Geräten.
+- Keine automatische Spracherkennung oder Aussprachebewertung.
